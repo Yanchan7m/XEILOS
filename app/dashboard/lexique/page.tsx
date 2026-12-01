@@ -24,7 +24,7 @@ export default function LexiquePage() {
             <span className="text-white/50">Simplement, avec un exemple.</span>
           </h1>
           <p className="mt-4 max-w-2xl text-[14px] leading-relaxed text-white/55">
-            {`${LEXIQUE.length} mots classés par thème.`} Si tu débutes, lis d&apos;abord « Les bases » et « Gestion du risque ».
+            {`${LEXIQUE.length} mots classés par thème.`}{" "}Si tu débutes, lis d&apos;abord « Les bases » et « Gestion du risque ».
             Les chiffres des exemples sont fictifs.
           </p>
 
