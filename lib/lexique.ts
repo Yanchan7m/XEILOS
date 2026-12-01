@@ -13,16 +13,15 @@ export const CATEGORIES = [
 export type Categorie = (typeof CATEGORIES)[number];
 
 // Le symbole et la couleur de chaque thème (01/12/2026, demande du propriétaire,
-// d'après la V4 d'ENSECU : un carré en dégradé portant le symbole, devant le nom).
-export const THEME: Record<Categorie, { emoji: string; a: string; b: string; resume: string }> = {
-  "Les bases": { emoji: "📘", a: "#2563EB", b: "#1E3A8A", resume: "Acheter, vendre, pip, lot" },
-  "Gestion du risque": { emoji: "🛡️", a: "#16A34A", b: "#14532D", resume: "Stop, taille, drawdown" },
-  "Ordres et exécution": { emoji: "🎯", a: "#F59E0B", b: "#B45309", resume: "Marché, limite, slippage" },
-  "Lecture du marché": { emoji: "📈", a: "#06B6D4", b: "#155E75", resume: "Tendance, niveaux, volume" },
-  "Prop firms": { emoji: "🏦", a: "#8B5CF6", b: "#4C1D95", resume: "Challenge, règles, payout" },
-  "Psychologie": { emoji: "🧠", a: "#EC4899", b: "#9D174D", resume: "Discipline, émotions" },
+// d'après la V4 d'ENSECU : un carré en dégradé portant le symbole au trait, devant le nom ; pas d'émoji).
+export const THEME: Record<Categorie, { icone: string; a: string; b: string; resume: string }> = {
+  "Les bases": { icone: "M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 23H20M8 7h8M8 11h6", a: "#2563EB", b: "#1E3A8A", resume: "Acheter, vendre, pip, lot" },
+  "Gestion du risque": { icone: "M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6zM9 12l2 2 4-4", a: "#16A34A", b: "#14532D", resume: "Stop, taille, drawdown" },
+  "Ordres et exécution": { icone: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01", a: "#F59E0B", b: "#B45309", resume: "Marché, limite, slippage" },
+  "Lecture du marché": { icone: "M3 3v18h18M7 15l4-4 3 3 6-7M16 7h4v4", a: "#06B6D4", b: "#155E75", resume: "Tendance, niveaux, volume" },
+  "Prop firms": { icone: "M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18", a: "#8B5CF6", b: "#4C1D95", resume: "Challenge, règles, payout" },
+  "Psychologie": { icone: "M12 3a6 6 0 0 0-6 6c0 2.2 1 3.6 2 4.6V17a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-3.4c1-1 2-2.4 2-4.6a6 6 0 0 0-6-6zM10 22h4M12 7v3M10 10h4", a: "#EC4899", b: "#9D174D", resume: "Discipline, émotions" },
 };
-export const EMOJI = Object.fromEntries(Object.entries(THEME).map(([k, v]) => [k, v.emoji])) as Record<Categorie, string>;
 
 export type Terme = {
   /** Identifiant stable (ancre, clé React). */
