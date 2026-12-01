@@ -12,6 +12,18 @@ export const CATEGORIES = [
 
 export type Categorie = (typeof CATEGORIES)[number];
 
+// Le symbole et la couleur de chaque thème (01/12/2026, demande du propriétaire,
+// d'après la V4 d'ENSECU : un carré en dégradé portant le symbole, devant le nom).
+export const THEME: Record<Categorie, { emoji: string; a: string; b: string; resume: string }> = {
+  "Les bases": { emoji: "📘", a: "#2563EB", b: "#1E3A8A", resume: "Acheter, vendre, pip, lot" },
+  "Gestion du risque": { emoji: "🛡️", a: "#16A34A", b: "#14532D", resume: "Stop, taille, drawdown" },
+  "Ordres et exécution": { emoji: "🎯", a: "#F59E0B", b: "#B45309", resume: "Marché, limite, slippage" },
+  "Lecture du marché": { emoji: "📈", a: "#06B6D4", b: "#155E75", resume: "Tendance, niveaux, volume" },
+  "Prop firms": { emoji: "🏦", a: "#8B5CF6", b: "#4C1D95", resume: "Challenge, règles, payout" },
+  "Psychologie": { emoji: "🧠", a: "#EC4899", b: "#9D174D", resume: "Discipline, émotions" },
+};
+export const EMOJI = Object.fromEntries(Object.entries(THEME).map(([k, v]) => [k, v.emoji])) as Record<Categorie, string>;
+
 export type Terme = {
   /** Identifiant stable (ancre, clé React). */
   id: string;
